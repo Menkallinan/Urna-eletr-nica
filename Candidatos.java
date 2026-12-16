@@ -1,7 +1,7 @@
 enum Candidato {
     // numero, presidente, partido do presidente, vice, partido do vice
     LULA(13, "Lula", "PT", "Geraldo Alckmin", "PSB"),
-    FLAVIO(22, "Flávio", "PL", "Alfredo Gaspar", "PL");
+    FLAVIO(22, "Flavio", "PL", "Alfredo Gaspar", "PL");
 
     private final int numero;
     private final String nomePresidente;
